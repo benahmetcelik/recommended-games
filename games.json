@@ -1,0 +1,141 @@
+{
+  "version": 1,
+  "games": [
+    {
+      "id": "water-sort",
+      "active": true,
+      "weight": 1,
+      "bundleId": "com.benahmetcelik.watersort",
+      "playStore": true,
+      "appStoreId": "6837890192",
+      "icon": "icons/water-sort.png",
+      "title": {
+        "en": "Water Sort",
+        "tr": "Water Sort"
+      },
+      "tagline": {
+        "en": "Relaxing color sorting puzzle. 200 levels!",
+        "tr": "Rahatlatıcı renk sıralama bulmacası. 200 bölüm!"
+      }
+    },
+    {
+      "id": "pet-world",
+      "active": true,
+      "weight": 1,
+      "bundleId": "com.benahmetcelik.petworld",
+      "playStore": true,
+      "appStoreId": "6837890363",
+      "icon": "icons/pet-world.png",
+      "title": {
+        "en": "Pet World",
+        "tr": "Pet World"
+      },
+      "tagline": {
+        "en": "Adopt a cute pet, feed it, bathe it and play!",
+        "tr": "Sevimli bir hayvan sahiplen; besle, yıka, oyna!"
+      }
+    },
+    {
+      "id": "crazy-run",
+      "active": true,
+      "weight": 1,
+      "bundleId": "com.benahmetcelik.crazyrun",
+      "playStore": true,
+      "appStoreId": "6837890449",
+      "icon": "icons/crazy-run.png",
+      "title": {
+        "en": "Crazy Run",
+        "tr": "Crazy Run"
+      },
+      "tagline": {
+        "en": "Swipe to dodge, jump and slide in an endless run!",
+        "tr": "Kaydır, zıpla, kay ve engellerden kaç!"
+      }
+    },
+    {
+      "id": "car-climb",
+      "active": true,
+      "weight": 1,
+      "bundleId": "com.benahmetcelik.carclimb",
+      "playStore": true,
+      "appStoreId": "6837890519",
+      "icon": "icons/car-climb.png",
+      "title": {
+        "en": "Car Climb",
+        "tr": "Car Climb"
+      },
+      "tagline": {
+        "en": "Drive up wild hills, do flips, upgrade your car!",
+        "tr": "Tepelere tırman, takla at, aracını geliştir!"
+      }
+    },
+    {
+      "id": "hole-master",
+      "active": true,
+      "weight": 1,
+      "bundleId": "com.benahmetcelik.holemaster",
+      "playStore": true,
+      "appStoreId": "",
+      "icon": "icons/hole-master.png",
+      "title": {
+        "en": "Hole Master",
+        "tr": "Hole Master"
+      },
+      "tagline": {
+        "en": "Move the hole, swallow everything and grow!",
+        "tr": "Deliği gezdir, her şeyi yut ve büyü!"
+      }
+    },
+    {
+      "id": "screw-master",
+      "active": true,
+      "weight": 1,
+      "bundleId": "com.benahmetcelik.screwmaster",
+      "playStore": true,
+      "appStoreId": "",
+      "icon": "icons/screw-master.png",
+      "title": {
+        "en": "Screw Master",
+        "tr": "Screw Master"
+      },
+      "tagline": {
+        "en": "Unscrew pins in the right order and fill the boxes!",
+        "tr": "Vidaları doğru sırayla sök, kutuları doldur!"
+      }
+    },
+    {
+      "id": "bridge-builder",
+      "active": true,
+      "weight": 1,
+      "bundleId": "com.benahmetcelik.bridgebuilder",
+      "playStore": true,
+      "appStoreId": "",
+      "icon": "icons/bridge-builder.png",
+      "title": {
+        "en": "Bridge Builder",
+        "tr": "Bridge Builder"
+      },
+      "tagline": {
+        "en": "Build a bridge, press TEST and watch it hold!",
+        "tr": "Köprünü kur, TEST'e bas ve dayanmasını izle!"
+      }
+    },
+    {
+      "id": "screw-factory",
+      "active": true,
+      "weight": 1,
+      "bundleId": "com.benahmetcelik.screwfactory",
+      "playStore": true,
+      "appStoreId": "",
+      "icon": "icons/screw-factory.png",
+      "title": {
+        "en": "Screw Factory",
+        "tr": "Screw Factory"
+      },
+      "tagline": {
+        "en": "Grow a tiny workshop into a huge factory!",
+        "tr": "Küçük atölyeni dev bir fabrikaya dönüştür!"
+      }
+    }
+  ]
+}
