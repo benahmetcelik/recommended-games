@@ -136,6 +136,23 @@
         "en": "Grow a tiny workshop into a huge factory!",
         "tr": "Küçük atölyeni dev bir fabrikaya dönüştür!"
       }
+    },
+    {
+      "id": "tidepool-tinker",
+      "active": true,
+      "weight": 1,
+      "bundleId": "com.benahmetcelik.tidepooltinker",
+      "playStore": true,
+      "appStoreId": "",
+      "icon": "icons/tidepool-tinker.png",
+      "title": {
+        "en": "Tidepool Tinker",
+        "tr": "Tidepool Tinker"
+      },
+      "tagline": {
+        "en": "Merge shells, fill boat orders, restore the tidepools!",
+        "tr": "Kabukları birleştir, teknelere sipariş yetiştir, havuzları canlandır!"
+      }
     }
   ]
 }
