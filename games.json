@@ -153,6 +153,23 @@
         "en": "Merge shells, fill boat orders, restore the tidepools!",
         "tr": "Kabukları birleştir, teknelere sipariş yetiştir, havuzları canlandır!"
       }
+    },
+    {
+      "id": "kite-breeze",
+      "active": true,
+      "weight": 1,
+      "bundleId": "com.benahmetcelik.breezykites",
+      "playStore": true,
+      "appStoreId": "",
+      "icon": "icons/kite-breeze.png",
+      "title": {
+        "en": "Breezy Kites",
+        "tr": "Breezy Kites"
+      },
+      "tagline": {
+        "en": "Untangle the kites, ride the changing wind!",
+        "tr": "Uçurtmaları çöz, değişen rüzgârı yakala!"
+      }
     }
   ]
 }
