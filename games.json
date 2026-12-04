@@ -170,6 +170,23 @@
         "en": "Untangle the kites, ride the changing wind!",
         "tr": "Uçurtmaları çöz, değişen rüzgârı yakala!"
       }
+    },
+    {
+      "id": "orchard-carousel",
+      "active": true,
+      "weight": 1,
+      "bundleId": "com.benahmetcelik.orchardcarousel",
+      "playStore": true,
+      "appStoreId": "",
+      "icon": "icons/orchard-carousel.png",
+      "title": {
+        "en": "Orchard Carousel",
+        "tr": "Orchard Carousel"
+      },
+      "tagline": {
+        "en": "Send baskets to the market stands before the carousel jams!",
+        "tr": "Sepetleri tezgâhlara gönder, atlıkarınca sıkışmadan tüm tarifleri doldur!"
+      }
     }
   ]
 }
