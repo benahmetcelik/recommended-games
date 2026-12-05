@@ -187,6 +187,23 @@
         "en": "Send baskets to the market stands before the carousel jams!",
         "tr": "Sepetleri tezgâhlara gönder, atlıkarınca sıkışmadan tüm tarifleri doldur!"
       }
+    },
+    {
+      "id": "moonflower-beds",
+      "active": true,
+      "weight": 1,
+      "bundleId": "com.benahmetcelik.moonflowerbeds",
+      "playStore": true,
+      "appStoreId": "",
+      "icon": "icons/moonflower-beds.png",
+      "title": {
+        "en": "Moonflower Beds",
+        "tr": "Moonflower Beds"
+      },
+      "tagline": {
+        "en": "Plant one moonflower in every row, column and bed. Calm logic under the moon.",
+        "tr": "Her satıra, sütuna ve tarhaya tek bir ay çiçeği dik. Ay ışığında sakin mantık."
+      }
     }
   ]
 }
