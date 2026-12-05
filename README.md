@@ -42,8 +42,38 @@ that are already installed.
 3. Validate the file, then commit and push to `main`:
 
 ```bash
-python3 -m json.tool games.json > /dev/null && echo valid
+python3 validate.py
 ```
+
+`validate.py` checks the JSON, required and misspelled keys, duplicate ids, icon size (256×256 PNG), text lengths and
+the targeting fields below. GitHub runs it on every push too; a red run means the games are reading a broken feed, so fix it at once.
+
+## Targeting and frequency (optional, game-core v0.1.12+)
+
+Leave these out to promote a game everywhere, as before. Older game versions ignore them.
+
+```json
+{
+  "countries": ["TR", "DE"],     // only on devices in these countries; unknown country does not match
+  "languages": ["tr"],           // only for these device languages (ISO 639-1)
+  "startsAt": "2026-12-20",      // first UTC day shown (included)
+  "endsAt": "2026-12-31",        // last UTC day shown (included)
+  "maxImpressions": 5,           // most automatic cards of this game one device ever sees
+  "minHours": 72                 // hours before the same device sees an automatic card of this game again
+}
+```
+
+Fields combine with AND, values inside a list with OR. `maxImpressions` and `minHours` limit only the automatic card
+at natural breaks; the "More Games" list in Settings always shows every matching game. These limits come on top of the
+remote-config caps (`crosspromo.*`), never instead of them. The country comes from the shared backend's daily ping
+(Cloudflare country, no address stored), so a brand-new install has no country until its first ping answers.
+
+## Measuring
+
+Games on game-core v0.1.12+ count every card shown, button tapped and store page opened on the shared backend
+(`play-api.webkedi.com`, repo `game-backend`) as plain daily counters per source game, promoted game and placement.
+`game-backend/stats.py` prints impressions, clicks and click-through rate per promoted game. Use it to set `weight`:
+raise it for games that get clicks, lower it or add `maxImpressions` for games nobody taps.
 
 Installed-game detection uses the iOS URL scheme `webkedi-<last part of bundleId>`, for example `webkedi-watersort`. The game-core build tool
 registers it automatically, so you don't add anything per game.

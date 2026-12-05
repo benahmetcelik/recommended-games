@@ -99,7 +99,7 @@
         "tr": "Screw Master"
       },
       "tagline": {
-        "en": "Unscrew pins in the right order and fill the boxes!",
+        "en": "Unscrew pins in the right order, fill the boxes!",
         "tr": "Vidaları doğru sırayla sök, kutuları doldur!"
       }
     },
@@ -150,8 +150,8 @@
         "tr": "Tidepool Tinker"
       },
       "tagline": {
-        "en": "Merge shells, fill boat orders, restore the tidepools!",
-        "tr": "Kabukları birleştir, teknelere sipariş yetiştir, havuzları canlandır!"
+        "en": "Merge shells, fill orders, restore the tidepools!",
+        "tr": "Kabukları birleştir, gelgit havuzlarını canlandır!"
       }
     },
     {
@@ -184,8 +184,8 @@
         "tr": "Orchard Carousel"
       },
       "tagline": {
-        "en": "Send baskets to the market stands before the carousel jams!",
-        "tr": "Sepetleri tezgâhlara gönder, atlıkarınca sıkışmadan tüm tarifleri doldur!"
+        "en": "Send baskets to market before the carousel jams!",
+        "tr": "Sepetleri tezgâha gönder, atlıkarınca sıkışmasın!"
       }
     },
     {
@@ -201,8 +201,8 @@
         "tr": "Moonflower Beds"
       },
       "tagline": {
-        "en": "Plant one moonflower in every row, column and bed. Calm logic under the moon.",
-        "tr": "Her satıra, sütuna ve tarhaya tek bir ay çiçeği dik. Ay ışığında sakin mantık."
+        "en": "One moonflower per row, column and bed. Pure calm.",
+        "tr": "Her satır, sütun ve tarhaya tek ay çiçeği dik."
       }
     }
   ]
