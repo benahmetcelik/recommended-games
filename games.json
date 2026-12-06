@@ -221,6 +221,23 @@
         "en": "Nudge toys into the toy box. Fewest nudges wins!",
         "tr": "Oyuncakları kutuya yuvarla. En az itişle kazan!"
       }
+    },
+    {
+      "id": "pipstone",
+      "active": false,
+      "weight": 1,
+      "bundleId": "com.benahmetcelik.pipstone",
+      "playStore": true,
+      "appStoreId": "6843782273",
+      "icon": "icons/pipstone.png",
+      "title": {
+        "en": "Pipstone",
+        "tr": "Pipstone"
+      },
+      "tagline": {
+        "en": "Cozy family dice race. Pass and play!",
+        "tr": "Sıcacık aile zar yarışı. Telefonu elden ele!"
+      }
     }
   ]
 }
