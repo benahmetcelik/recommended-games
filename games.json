@@ -204,6 +204,23 @@
         "en": "One moonflower per row, column and bed. Pure calm.",
         "tr": "Her satır, sütun ve tarhaya tek ay çiçeği dik."
       }
+    },
+    {
+      "id": "tidy-tumble",
+      "active": false,
+      "weight": 1,
+      "bundleId": "com.benahmetcelik.tidytumble",
+      "playStore": true,
+      "appStoreId": "6843756792",
+      "icon": "icons/tidy-tumble.png",
+      "title": {
+        "en": "Tidy Tumble",
+        "tr": "Tidy Tumble"
+      },
+      "tagline": {
+        "en": "Nudge the toys into the toy box. Fewest nudges wins!",
+        "tr": "Oyuncakları kutuya yuvarla. En az itişle kazan!"
+      }
     }
   ]
 }
