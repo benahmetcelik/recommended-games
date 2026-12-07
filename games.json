@@ -323,6 +323,23 @@
         "en": "Turn mirrors and wake the sleepy lamps.",
         "tr": "Aynaları çevir, uykulu lambaları uyandır."
       }
+    },
+    {
+      "id": "tuftwood",
+      "active": false,
+      "weight": 1,
+      "bundleId": "com.benahmetcelik.tuftwood",
+      "playStore": true,
+      "appStoreId": "",
+      "icon": "icons/tuftwood.png",
+      "title": {
+        "en": "Tuftwood",
+        "tr": "Tuftwood"
+      },
+      "tagline": {
+        "en": "Lift baskets and find the hidden toys.",
+        "tr": "Sepetleri kaldır, saklı oyuncakları bul."
+      }
     }
   ]
 }
