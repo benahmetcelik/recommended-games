@@ -306,6 +306,23 @@
         "en": "Spot what doesn't belong in cosy little rooms.",
         "tr": "Sakin minik odalarda yerinde olmayanı bul."
       }
+    },
+    {
+      "id": "misty-pockets",
+      "active": false,
+      "weight": 1,
+      "bundleId": "com.benahmetcelik.hushlanterns",
+      "playStore": true,
+      "appStoreId": "",
+      "icon": "icons/misty-pockets.png",
+      "title": {
+        "en": "Hush Lanterns",
+        "tr": "Hush Lanterns"
+      },
+      "tagline": {
+        "en": "Turn mirrors and wake the sleepy lamps.",
+        "tr": "Aynaları çevir, uykulu lambaları uyandır."
+      }
     }
   ]
 }
