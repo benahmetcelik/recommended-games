@@ -340,6 +340,23 @@
         "en": "Lift baskets and find the hidden toys.",
         "tr": "Sepetleri kaldır, saklı oyuncakları bul."
       }
+    },
+    {
+      "id": "snug-letters",
+      "active": false,
+      "weight": 1,
+      "bundleId": "com.benahmetcelik.snugletters",
+      "playStore": true,
+      "appStoreId": "",
+      "icon": "icons/snugletters.png",
+      "title": {
+        "en": "Snug Letters",
+        "tr": "Snug Letters"
+      },
+      "tagline": {
+        "en": "Fill cosy word paths with picture clues.",
+        "tr": "Resim ipuçlarıyla kelime yollarını doldur."
+      }
     }
   ]
 }
