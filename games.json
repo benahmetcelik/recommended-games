@@ -408,6 +408,7 @@
         "en": "Mix rain, wind and fan sounds for sleep.",
         "tr": "Uyku için yağmur, rüzgâr ve fan sesleri."
       }
-    }
+    },
+    {"id": "lampwink", "active": false, "weight": 1, "bundleId": "com.benahmetcelik.lampwink", "playStore": true, "appStoreId": "", "icon": "icons/lampwink.png", "title": {"en": "Lampwink", "tr": "Lampwink"}, "tagline": {"en": "Study a cosy alcove, then spot what changed.", "tr": "Sıcak bir köşeyi incele, neyin değiştiğini bul."}}
   ]
 }
