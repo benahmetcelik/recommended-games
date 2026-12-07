@@ -374,6 +374,7 @@
         "en": "Dive into tiny rooms and find the Wickling.",
         "tr": "Minik odalara dal, Wickling'i bul."
       }
-    }
+    },
+    {"id": "code-pocket", "active": false, "weight": 1, "bundleId": "com.benahmetcelik.quillcode", "playStore": true, "appStoreId": "", "icon": "icons/quillcode.png", "title": {"en": "Quillcode", "tr": "Quillcode"}, "tagline": {"en": "Scan QR codes and see where links really go.", "tr": "QR kodu tara, linkin gerçek adresini gör."}}
   ]
 }
