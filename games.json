@@ -255,6 +255,23 @@
         "en": "Loop home and turn the meadow into your garden!",
         "tr": "Halka çiz, eve dön, çayır senin bahçen olsun!"
       }
+    },
+    {
+      "id": "firefly-hedgeway",
+      "active": false,
+      "weight": 1,
+      "bundleId": "com.benahmetcelik.fireflyhedgeway",
+      "playStore": true,
+      "appStoreId": "",
+      "icon": "icons/firefly-hedgeway.png",
+      "title": {
+        "en": "Firefly Hedgeway",
+        "tr": "Firefly Hedgeway"
+      },
+      "tagline": {
+        "en": "Turn the hedges, guide the fireflies home!",
+        "tr": "Çitleri çevir, ateş böceklerini eve götür!"
+      }
     }
   ]
 }
