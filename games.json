@@ -357,6 +357,23 @@
         "en": "Fill cosy word paths with picture clues.",
         "tr": "Resim ipuçlarıyla kelime yollarını doldur."
       }
+    },
+    {
+      "id": "smallwick",
+      "active": false,
+      "weight": 1,
+      "bundleId": "com.benahmetcelik.smallwick",
+      "playStore": true,
+      "appStoreId": "",
+      "icon": "icons/smallwick.png",
+      "title": {
+        "en": "Smallwick",
+        "tr": "Smallwick"
+      },
+      "tagline": {
+        "en": "Dive into tiny rooms and find the Wickling.",
+        "tr": "Minik odalara dal, Wickling'i bul."
+      }
     }
   ]
 }
