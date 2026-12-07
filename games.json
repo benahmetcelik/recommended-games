@@ -238,6 +238,23 @@
         "en": "Cozy family dice race. Pass and play!",
         "tr": "Sıcacık aile zar yarışı. Telefonu elden ele!"
       }
+    },
+    {
+      "id": "snail-meadow",
+      "active": false,
+      "weight": 1,
+      "bundleId": "com.benahmetcelik.snailmeadow",
+      "playStore": true,
+      "appStoreId": "",
+      "icon": "icons/snail-meadow.png",
+      "title": {
+        "en": "Snail Meadow",
+        "tr": "Snail Meadow"
+      },
+      "tagline": {
+        "en": "Loop home and turn the meadow into your garden!",
+        "tr": "Halka çiz, eve dön, çayır senin bahçen olsun!"
+      }
     }
   ]
 }
