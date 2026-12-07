@@ -289,6 +289,23 @@
         "en": "Scrub dusty curios back to life!",
         "tr": "Tozlu hazineleri yeniden canlandır!"
       }
+    },
+    {
+      "id": "odd-nook",
+      "active": false,
+      "weight": 1,
+      "bundleId": "com.benahmetcelik.oddnook",
+      "playStore": true,
+      "appStoreId": "",
+      "icon": "icons/odd-nook.png",
+      "title": {
+        "en": "Odd Nook",
+        "tr": "Odd Nook"
+      },
+      "tagline": {
+        "en": "Spot what doesn't belong in cosy little rooms.",
+        "tr": "Sakin minik odalarda yerinde olmayanı bul."
+      }
     }
   ]
 }
