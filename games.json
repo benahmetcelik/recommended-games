@@ -224,10 +224,10 @@
     },
     {
       "id": "pipstone",
-      "active": false,
+      "active": true,
       "weight": 1,
       "bundleId": "com.benahmetcelik.pipstone",
-      "playStore": true,
+      "playStore": false,
       "appStoreId": "6843782273",
       "icon": "icons/pipstone.png",
       "title": {
@@ -409,6 +409,22 @@
         "tr": "Uyku için yağmur, rüzgâr ve fan sesleri."
       }
     },
-    {"id": "lampwink", "active": false, "weight": 1, "bundleId": "com.benahmetcelik.lampwink", "playStore": true, "appStoreId": "", "icon": "icons/lampwink.png", "title": {"en": "Lampwink", "tr": "Lampwink"}, "tagline": {"en": "Study a cosy alcove, then spot what changed.", "tr": "Sıcak bir köşeyi incele, neyin değiştiğini bul."}}
+    {
+      "id": "lampwink",
+      "active": false,
+      "weight": 1,
+      "bundleId": "com.benahmetcelik.lampwink",
+      "playStore": true,
+      "appStoreId": "",
+      "icon": "icons/lampwink.png",
+      "title": {
+        "en": "Lampwink",
+        "tr": "Lampwink"
+      },
+      "tagline": {
+        "en": "Study a cosy alcove, then spot what changed.",
+        "tr": "Sıcak bir köşeyi incele, neyin değiştiğini bul."
+      }
+    }
   ]
 }
