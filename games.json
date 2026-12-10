@@ -75,7 +75,7 @@
       "weight": 1,
       "bundleId": "com.benahmetcelik.holemaster",
       "playStore": true,
-      "appStoreId": "",
+      "appStoreId": "6838218379",
       "icon": "icons/hole-master.png",
       "title": {
         "en": "Hole Master",
@@ -92,7 +92,7 @@
       "weight": 1,
       "bundleId": "com.benahmetcelik.screwmaster",
       "playStore": true,
-      "appStoreId": "",
+      "appStoreId": "6838218513",
       "icon": "icons/screw-master.png",
       "title": {
         "en": "Screw Master",
@@ -109,7 +109,7 @@
       "weight": 1,
       "bundleId": "com.benahmetcelik.bridgebuilder",
       "playStore": true,
-      "appStoreId": "",
+      "appStoreId": "6838218696",
       "icon": "icons/bridge-builder.png",
       "title": {
         "en": "Bridge Builder",
@@ -126,7 +126,7 @@
       "weight": 1,
       "bundleId": "com.benahmetcelik.screwfactory",
       "playStore": true,
-      "appStoreId": "",
+      "appStoreId": "6838218838",
       "icon": "icons/screw-factory.png",
       "title": {
         "en": "Screw Factory",
@@ -143,7 +143,7 @@
       "weight": 1,
       "bundleId": "com.benahmetcelik.tidepooltinker",
       "playStore": true,
-      "appStoreId": "",
+      "appStoreId": "6843013985",
       "icon": "icons/tidepool-tinker.png",
       "title": {
         "en": "Tidepool Tinker",
@@ -160,7 +160,7 @@
       "weight": 1,
       "bundleId": "com.benahmetcelik.breezykites",
       "playStore": true,
-      "appStoreId": "",
+      "appStoreId": "6843012589",
       "icon": "icons/kite-breeze.png",
       "title": {
         "en": "Breezy Kites",
