@@ -207,10 +207,10 @@
     },
     {
       "id": "tidy-tumble",
-      "active": false,
+      "active": true,
       "weight": 1,
       "bundleId": "com.benahmetcelik.tidytumble",
-      "playStore": true,
+      "playStore": false,
       "appStoreId": "6843756792",
       "icon": "icons/tidy-tumble.png",
       "title": {
