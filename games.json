@@ -459,6 +459,23 @@
         "en": "Drop a pebble, guide the ducklings home.",
         "tr": "Bir çakıl at, ördek yavrularını yuvaya götür."
       }
+    },
+    {
+      "id": "tickstrip",
+      "active": false,
+      "weight": 1,
+      "bundleId": "com.benahmetcelik.tickstrip",
+      "playStore": true,
+      "appStoreId": "",
+      "icon": "icons/tickstrip.png",
+      "title": {
+        "en": "Tickstrip",
+        "tr": "Tickstrip"
+      },
+      "tagline": {
+        "en": "Interval timer on a colorful strip.",
+        "tr": "Renkli şeritte aralık zamanlayıcı."
+      }
     }
   ]
 }
