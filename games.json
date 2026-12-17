@@ -578,6 +578,23 @@
         "en": "Match each shadow to the right object",
         "tr": "Her gölgeye uyan nesneyi bul"
       }
+    },
+    {
+      "id": "wobbly-rounds",
+      "active": false,
+      "weight": 1,
+      "bundleId": "com.benahmetcelik.wobblyrounds",
+      "playStore": false,
+      "appStoreId": "",
+      "icon": "icons/wobbly-rounds.png",
+      "title": {
+        "en": "Wobbly Rounds",
+        "tr": "Wobbly Rounds"
+      },
+      "tagline": {
+        "en": "Drop cute critters and keep the dish level",
+        "tr": "Hayvancıkları bırak, tabağı dengede tut"
+      }
     }
   ]
 }
