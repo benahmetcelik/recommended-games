@@ -425,6 +425,23 @@
         "en": "Study a cosy alcove, then spot what changed.",
         "tr": "Sıcak bir köşeyi incele, neyin değiştiğini bul."
       }
+    },
+    {
+      "id": "mellow-brushes",
+      "active": false,
+      "weight": 1,
+      "bundleId": "com.benahmetcelik.mellowbrushes",
+      "playStore": true,
+      "appStoreId": "",
+      "icon": "icons/mellow-brushes.png",
+      "title": {
+        "en": "Mellow Brushes",
+        "tr": "Mellow Brushes"
+      },
+      "tagline": {
+        "en": "Calm watercolor coloring. Tap and watch it bloom.",
+        "tr": "Sakin suluboya boyama. Dokun, renk açsın."
+      }
     }
   ]
 }
