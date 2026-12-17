@@ -646,6 +646,23 @@
         "en": "Launch your plane and glide farther",
         "tr": "Uçağını fırlat, daha uzağa süzül"
       }
+    },
+    {
+      "id": "apogee-yard",
+      "active": false,
+      "weight": 1,
+      "bundleId": "com.benahmetcelik.apogeeyard",
+      "playStore": false,
+      "appStoreId": "",
+      "icon": "icons/apogee-yard.png",
+      "title": {
+        "en": "Apogee Yard",
+        "tr": "Apogee Yard"
+      },
+      "tagline": {
+        "en": "Launch your rocket and drop stages on time",
+        "tr": "Roketini fırlat, kademeleri zamanında ayır"
+      }
     }
   ]
 }
