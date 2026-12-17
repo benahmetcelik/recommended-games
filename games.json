@@ -476,6 +476,7 @@
         "en": "Interval timer on a colorful strip.",
         "tr": "Renkli şeritte aralık zamanlayıcı."
       }
-    }
+    },
+    {"id": "mellow-pockets", "active": false, "weight": 1, "bundleId": "com.benahmetcelik.mellowpockets", "playStore": true, "appStoreId": "", "icon": "icons/mellow-pockets.png", "title": {"en": "Mellow Pockets", "tr": "Mellow Pockets"}, "tagline": {"en": "Set the arrows and sort the beads by colour.", "tr": "Okları ayarla, boncukları renklerine ayır."}}
   ]
 }
