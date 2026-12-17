@@ -561,6 +561,23 @@
         "en": "Fold the quilt and button it into the pocket",
         "tr": "Yorganı katla, düğmeleri dik, cebe sığdır"
       }
+    },
+    {
+      "id": "snipshade",
+      "active": false,
+      "weight": 1,
+      "bundleId": "com.benahmetcelik.snipshade",
+      "playStore": false,
+      "appStoreId": "",
+      "icon": "icons/snipshade.png",
+      "title": {
+        "en": "Snipshade",
+        "tr": "Snipshade"
+      },
+      "tagline": {
+        "en": "Match each shadow to the right object",
+        "tr": "Her gölgeye uyan nesneyi bul"
+      }
     }
   ]
 }
