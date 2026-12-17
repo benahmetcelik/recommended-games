@@ -680,6 +680,23 @@
         "en": "Slide each bead to its matching nest",
         "tr": "Boncukları rengindeki yuvaya kaydır"
       }
+    },
+    {
+      "id": "deepkeel",
+      "active": false,
+      "weight": 1,
+      "bundleId": "com.benahmetcelik.deepkeel",
+      "playStore": false,
+      "appStoreId": "",
+      "icon": "icons/deepkeel.png",
+      "title": {
+        "en": "Deepkeel",
+        "tr": "Deepkeel"
+      },
+      "tagline": {
+        "en": "Steer your sub down a dark trench",
+        "tr": "Denizaltını karanlık hendeğe indir"
+      }
     }
   ]
 }
