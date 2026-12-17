@@ -527,6 +527,23 @@
         "en": "Hop wobbly stones and light every lantern",
         "tr": "Sallanan taşlarda zıpla, fenerleri yak"
       }
+    },
+    {
+      "id": "lullwake",
+      "active": false,
+      "weight": 1,
+      "bundleId": "com.benahmetcelik.lullwake",
+      "playStore": false,
+      "appStoreId": "",
+      "icon": "icons/lullwake.png",
+      "title": {
+        "en": "Lullwake",
+        "tr": "Lullwake"
+      },
+      "tagline": {
+        "en": "A soft alarm that fades in gently",
+        "tr": "Yavaşça yükselen nazik alarm"
+      }
     }
   ]
 }
