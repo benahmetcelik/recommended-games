@@ -510,6 +510,23 @@
         "en": "Bin day and chore reminders on a wheel",
         "tr": "Çöp günü ve ev işi hatırlatmaları"
       }
+    },
+    {
+      "id": "brookhop",
+      "active": false,
+      "weight": 1,
+      "bundleId": "com.benahmetcelik.brookhop",
+      "playStore": false,
+      "appStoreId": "",
+      "icon": "icons/brookhop.png",
+      "title": {
+        "en": "Brookhop",
+        "tr": "Brookhop"
+      },
+      "tagline": {
+        "en": "Hop wobbly stones and light every lantern",
+        "tr": "Sallanan taşlarda zıpla, fenerleri yak"
+      }
     }
   ]
 }
