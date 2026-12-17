@@ -663,6 +663,23 @@
         "en": "Launch your rocket and drop stages on time",
         "tr": "Roketini fırlat, kademeleri zamanında ayır"
       }
+    },
+    {
+      "id": "mossy-beads",
+      "active": false,
+      "weight": 1,
+      "bundleId": "com.benahmetcelik.mossybeads",
+      "playStore": false,
+      "appStoreId": "",
+      "icon": "icons/mossy-beads.png",
+      "title": {
+        "en": "Mossy Beads",
+        "tr": "Mossy Beads"
+      },
+      "tagline": {
+        "en": "Slide each bead to its matching nest",
+        "tr": "Boncukları rengindeki yuvaya kaydır"
+      }
     }
   ]
 }
