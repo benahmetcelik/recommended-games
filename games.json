@@ -442,6 +442,23 @@
         "en": "Calm watercolor coloring. Tap and watch it bloom.",
         "tr": "Sakin suluboya boyama. Dokun, renk açsın."
       }
+    },
+    {
+      "id": "hushpond",
+      "active": false,
+      "weight": 1,
+      "bundleId": "com.benahmetcelik.hushpond",
+      "playStore": true,
+      "appStoreId": "",
+      "icon": "icons/hushpond.png",
+      "title": {
+        "en": "Hushpond",
+        "tr": "Hushpond"
+      },
+      "tagline": {
+        "en": "Drop a pebble, guide the ducklings home.",
+        "tr": "Bir çakıl at, ördek yavrularını yuvaya götür."
+      }
     }
   ]
 }
