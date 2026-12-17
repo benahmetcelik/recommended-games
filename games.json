@@ -544,6 +544,23 @@
         "en": "A soft alarm that fades in gently",
         "tr": "Yavaşça yükselen nazik alarm"
       }
+    },
+    {
+      "id": "merry-pockets",
+      "active": false,
+      "weight": 1,
+      "bundleId": "com.benahmetcelik.merrypockets",
+      "playStore": false,
+      "appStoreId": "",
+      "icon": "icons/merry-pockets.png",
+      "title": {
+        "en": "Merry Pockets",
+        "tr": "Merry Pockets"
+      },
+      "tagline": {
+        "en": "Fold the quilt and button it into the pocket",
+        "tr": "Yorganı katla, düğmeleri dik, cebe sığdır"
+      }
     }
   ]
 }
