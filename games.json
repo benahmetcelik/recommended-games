@@ -477,6 +477,39 @@
         "tr": "Renkli şeritte aralık zamanlayıcı."
       }
     },
-    {"id": "mellow-pockets", "active": false, "weight": 1, "bundleId": "com.benahmetcelik.mellowpockets", "playStore": true, "appStoreId": "", "icon": "icons/mellow-pockets.png", "title": {"en": "Mellow Pockets", "tr": "Mellow Pockets"}, "tagline": {"en": "Set the arrows and sort the beads by colour.", "tr": "Okları ayarla, boncukları renklerine ayır."}}
+    {
+      "id": "mellow-pockets",
+      "active": false,
+      "weight": 1,
+      "bundleId": "com.benahmetcelik.mellowpockets",
+      "playStore": true,
+      "appStoreId": "",
+      "icon": "icons/mellow-pockets.png",
+      "title": {
+        "en": "Mellow Pockets",
+        "tr": "Mellow Pockets"
+      },
+      "tagline": {
+        "en": "Set the arrows and sort the beads by colour.",
+        "tr": "Okları ayarla, boncukları renklerine ayır."
+      }
+    },
+    {
+      "id": "weekwheel",
+      "active": false,
+      "weight": 1,
+      "bundleId": "com.benahmetcelik.weekwheel",
+      "playStore": false,
+      "appStoreId": "",
+      "icon": "icons/weekwheel.png",
+      "title": {
+        "en": "Weekwheel",
+        "tr": "Weekwheel"
+      },
+      "tagline": {
+        "en": "Bin day and chore reminders on a wheel",
+        "tr": "Çöp günü ve ev işi hatırlatmaları"
+      }
+    }
   ]
 }
