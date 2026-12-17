@@ -612,6 +612,23 @@
         "en": "Tape, splash and peel fabric prints",
         "tr": "Bantla, sıçrat, soy: kumaş baskıları"
       }
+    },
+    {
+      "id": "mugwright",
+      "active": false,
+      "weight": 1,
+      "bundleId": "com.benahmetcelik.mugwright",
+      "playStore": false,
+      "appStoreId": "",
+      "icon": "icons/mugwright.png",
+      "title": {
+        "en": "Mugwright",
+        "tr": "Mugwright"
+      },
+      "tagline": {
+        "en": "Shape the clay to match the pot",
+        "tr": "Kili şekillendir, kabı eşleştir"
+      }
     }
   ]
 }
