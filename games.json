@@ -629,6 +629,23 @@
         "en": "Shape the clay to match the pot",
         "tr": "Kili şekillendir, kabı eşleştir"
       }
+    },
+    {
+      "id": "farwing",
+      "active": false,
+      "weight": 1,
+      "bundleId": "com.benahmetcelik.farwing",
+      "playStore": false,
+      "appStoreId": "",
+      "icon": "icons/farwing.png",
+      "title": {
+        "en": "Farwing",
+        "tr": "Farwing"
+      },
+      "tagline": {
+        "en": "Launch your plane and glide farther",
+        "tr": "Uçağını fırlat, daha uzağa süzül"
+      }
     }
   ]
 }
