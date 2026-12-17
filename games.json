@@ -595,6 +595,23 @@
         "en": "Drop cute critters and keep the dish level",
         "tr": "Hayvancıkları bırak, tabağı dengede tut"
       }
+    },
+    {
+      "id": "dapper-splashes",
+      "active": false,
+      "weight": 1,
+      "bundleId": "com.benahmetcelik.dappersplashes",
+      "playStore": false,
+      "appStoreId": "",
+      "icon": "icons/dapper-splashes.png",
+      "title": {
+        "en": "Dapper Splashes",
+        "tr": "Dapper Splashes"
+      },
+      "tagline": {
+        "en": "Tape, splash and peel fabric prints",
+        "tr": "Bantla, sıçrat, soy: kumaş baskıları"
+      }
     }
   ]
 }
